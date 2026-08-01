@@ -22,21 +22,6 @@ Once GitHub Pages is enabled:
 | Contact | `contact.html` |
 | Privacy Policy | `privacy.html` |
 
-## Features
-
-- Responsive design (mobile, tablet, desktop)
-- Professional blue, white & green color scheme
-- Contact / product inquiry form
-- WhatsApp floating chat button
-- Google Maps (Lagos)
-- Search overlay
-- SEO-ready meta tags
-
-## How to run locally
-
-1. Download or clone this repository
-2. Open `index.html` in your browser
-
 ## Contact
 
 - Phone: +234 8140 343817
