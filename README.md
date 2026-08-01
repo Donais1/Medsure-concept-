@@ -1,6 +1,5 @@
 # Medsure Concept
-
-Professional pharmaceutical website for **Medsure Concept** — a Nigeria-based company specializing in wholesale and retail supply of genuine medicines and healthcare products.
+a Nigeria-based company specializing in wholesale and retail supply of genuine medicines and healthcare products.
 
 **Location:** Lagos, Nigeria  
 **Phone:** +234 8140 343817  
