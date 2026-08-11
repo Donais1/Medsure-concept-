@@ -1,201 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="About Medsure Concept - a professional pharmaceutical company in Lagos, Nigeria dedicated to quality medicines, integrity, and healthcare excellence.">
-  <meta name="keywords" content="about Medsure Concept, pharmaceutical company Lagos, Nigeria medicines">
-  <title>About Us | Medsure Concept</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230a4d8c' width='100' height='100' rx='20'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>M</text></svg>">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Us — GONAT</title>
+  <meta name="description" content="About GONAT — our mission, team and values." />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
-  <header class="header">
-    <div class="header-top">
-      <div class="container">
-        <div class="header-top-left">
-          <span>📍 Lagos, Nigeria</span>
-          <a href="tel:+2348140343817">📞 +234 8140 343817</a>
-        </div>
-        <div class="header-top-right">
-          <a href="mailto:stevendonais@gmail.com">✉️ stevendonais@gmail.com</a>
-          <span>Mon–Fri: 8AM–5PM | Sat: 9AM–2PM</span>
-        </div>
-      </div>
+  <header class="site-header">
+    <div class="site-brand">
+      <div class="logo">GONAT</div>
+      <div class="tag">Herbal Medicine & Alcoholic Spirits</div>
     </div>
-    <div class="container">
-      <nav class="navbar">
-        <a href="index.html" class="logo">
-          <div class="logo-icon">MC</div>
-          <div class="logo-text">
-            <span class="brand">Medsure Concept</span>
-            <span class="tagline">Your Health, Our Priority</span>
-          </div>
-        </a>
-        <button class="mobile-toggle" aria-label="Toggle menu">
-          <span></span><span></span><span></span>
-        </button>
-        <div class="nav-links">
-          <a href="index.html">Home</a>
-          <a href="wholesale.html">Wholesale</a>
-          <a href="importation.html">Importation</a>
-          <a href="about.html" class="active">About Us</a>
-          <a href="contact.html">Contact</a>
-          <a href="#" class="search-btn" title="Search">🔍</a>
-          <a href="contact.html" class="nav-cta">Get a Quote</a>
-        </div>
-      </nav>
-    </div>
+    <button class="menu-btn" id="menuBtn3" aria-controls="navOverlay" aria-expanded="false" aria-label="Open menu">
+      <span class="hamburger" aria-hidden="true"></span>
+    </button>
   </header>
 
-  <div class="search-overlay">
-    <button class="search-close" aria-label="Close search">&times;</button>
-    <div class="search-box">
-      <input type="search" placeholder="Search products, services..." aria-label="Search">
-      <button type="button" aria-label="Submit search">🔍</button>
+  <nav id="navOverlay" class="nav-overlay" aria-hidden="true">
+    <button class="nav-close" id="menuClose3" aria-label="Close menu">&times;</button>
+    <div class="nav-grid" role="menu" aria-label="Main navigation">
+      <a class="nav-item" href="index.html" role="menuitem">Home</a>
+      <a class="nav-item" href="services.html" role="menuitem">Our Services</a>
+      <a class="nav-item" href="about.html" role="menuitem">About Us</a>
+      <a class="nav-item" href="contact.html" role="menuitem">Contact Us</a>
+      <a class="nav-item" href="policy.html" role="menuitem">Our Policy</a>
     </div>
-  </div>
+  </nav>
 
-  <section class="page-hero">
-    <div class="container">
-      <h1>About Medsure Concept</h1>
-      <p>Dedicated to improving healthcare through quality pharmaceutical supply</p>
+  <main class="container">
+    <h1>About GONAT</h1>
+    <p>GONAT is built on a commitment to traditional herbal knowledge combined with modern production standards. Our team includes herbalists and production specialists focused on product safety and consistency.</p>
+
+    <h2>Our Mission</h2>
+    <p>To provide safe, trusted herbal products and high-quality spirit drinks using responsible processes and ingredients sourced with care.</p>
+
+    <h2>Values</h2>
+    <ul>
+      <li>Quality & Safety</li>
+      <li>Respect for Tradition</li>
+      <li>Customer Focus</li>
+      <li>Integrity in Production</li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>GONAT</strong><p>Lagos Island</p></div>
+      <div><strong>Email</strong><p><a href="mailto:gonatteco@gmail.com">gonatteco@gmail.com</a></p></div>
+      <div><strong>Quick links</strong><p><a href="services.html">Services</a></p></div>
     </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-content">
-          <span class="badge">Who We Are</span>
-          <h2 style="margin-top:12px;">A Trusted Pharmaceutical Partner</h2>
-          <p>Medsure Concept is a professional pharmaceutical company dedicated to improving healthcare through the supply of quality medicines and healthcare products.</p>
-          <p>Based in Lagos, Nigeria, we serve healthcare providers, businesses, and individuals by delivering genuine pharmaceutical products with professionalism and integrity.</p>
-          <p>Our commitment is built on integrity, quality assurance, prompt delivery, and excellent customer service — ensuring that every client receives safe, affordable, and high-quality pharmaceutical solutions.</p>
-        </div>
-        <div>
-          <div class="hero-card" style="background:linear-gradient(135deg,var(--primary-blue),var(--primary-blue-dark));color:white;max-width:100%;">
-            <div class="icon-circle">🏥</div>
-            <h3>Lagos, Nigeria</h3>
-            <p>Serving hospitals, pharmacies, clinics, and individuals nationwide with genuine pharmaceutical products.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="mission-vision">
-        <div class="mv-card">
-          <h3>🎯 Our Mission</h3>
-          <p>To provide safe, effective, and affordable pharmaceutical products while maintaining the highest standards of quality and customer satisfaction.</p>
-        </div>
-        <div class="mv-card vision">
-          <h3>🔭 Our Vision</h3>
-          <p>To become one of Nigeria's leading pharmaceutical supply companies known for excellence, reliability, and innovation.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="badge">Core Values</span>
-        <h2>What Guides Us</h2>
-        <p>Our values shape every decision and every delivery.</p>
-      </div>
-      <div class="values-grid">
-        <div class="value-item">
-          <div class="val-icon">🛡️</div>
-          <h4>Integrity</h4>
-        </div>
-        <div class="value-item">
-          <div class="val-icon">⭐</div>
-          <h4>Quality</h4>
-        </div>
-        <div class="value-item">
-          <div class="val-icon">💼</div>
-          <h4>Professionalism</h4>
-        </div>
-        <div class="value-item">
-          <div class="val-icon">😊</div>
-          <h4>Customer Satisfaction</h4>
-        </div>
-        <div class="value-item">
-          <div class="val-icon">🔒</div>
-          <h4>Reliability</h4>
-        </div>
-        <div class="value-item">
-          <div class="val-icon">🏆</div>
-          <h4>Excellence</h4>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-banner">
-    <div class="container">
-      <h2>Your Health, Our Priority</h2>
-      <p>Partner with a company that puts quality and integrity first.</p>
-      <a href="contact.html" class="btn btn-primary">Get in Touch</a>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" class="logo">
-            <div class="logo-icon">MC</div>
-            <div class="logo-text">
-              <span class="brand">Medsure Concept</span>
-              <span class="tagline">Your Health, Our Priority</span>
-            </div>
-          </a>
-          <p>A professional pharmaceutical company dedicated to improving healthcare through the supply of quality medicines and healthcare products in Lagos, Nigeria.</p>
-          <div class="social-links">
-            <a href="#" title="Facebook" aria-label="Facebook">📘</a>
-            <a href="#" title="Twitter" aria-label="Twitter">🐦</a>
-            <a href="#" title="Instagram" aria-label="Instagram">📷</a>
-            <a href="https://wa.me/2348140343817" title="WhatsApp" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a>
-          </div>
-        </div>
-        <div>
-          <h4>Quick Links</h4>
-          <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="wholesale.html">Wholesale</a>
-            <a href="importation.html">Importation</a>
-            <a href="about.html">About Us</a>
-            <a href="contact.html">Contact Us</a>
-          </div>
-        </div>
-        <div>
-          <h4>Services</h4>
-          <div class="footer-links">
-            <a href="wholesale.html">Pharmaceutical Wholesale</a>
-            <a href="importation.html">Importation Services</a>
-            <a href="contact.html">Product Inquiry</a>
-            <a href="privacy.html">Privacy Policy</a>
-          </div>
-        </div>
-        <div>
-          <h4>Contact</h4>
-          <div class="footer-links">
-            <a href="#">📍 Lagos, Nigeria</a>
-            <a href="tel:+2348140343817">📞 +234 8140 343817</a>
-            <a href="mailto:stevendonais@gmail.com">✉️ stevendonais@gmail.com</a>
-            <span style="font-size:0.9rem;opacity:0.8;">Mon–Fri: 8AM–5PM<br>Sat: 9AM–2PM</span>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 Medsure Concept. All rights reserved. | <a href="privacy.html" style="color:inherit;">Privacy Policy</a></p>
-      </div>
-    </div>
+    <div class="copyright">© <span id="year3"></span> GONAT. All rights reserved.</div>
   </footer>
 
-  <a href="https://wa.me/2348140343817?text=Hello%20Medsure%20Concept%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20company." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
-
-  <script src="js/main.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
